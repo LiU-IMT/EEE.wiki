@@ -1,6 +1,8 @@
 # Installing LiU EEE
 
-**DOCUMENT UNDER CONSTRUCTION... Installation using the present version of instructions might be possible for experienced hackers...**
+**DOCUMENT UNDER CONSTRUCTION...**
+
+**Installation using the present untested version of instructions might be possible for experienced hackers... Feedback and help is welcome**
 
 ##Maven
 * First make sure that your system has Java and Maven installed, see http://maven.apache.org/ (You may need to modify your system path setting manually to be able to execute the mvn command in a simple way from any directory.)
@@ -16,8 +18,15 @@ LiU EEE depends on the openEHR java-libs, but right now (when this is written) t
 
 ##eXist XML database
 * Install version 2.0 (or higher) of the eXist database found at http://exist-db.org/ During installation you will be asked to create and remember an administrator password.
-* After installation log in using the eXist admin tools and
-** Add a new database named EEE. 
-** Create a user named eee and assign that user a password (not the same as your admin password).
-** Give user eee write priviledges for the database EEE
-** Edit the restserver.propertises file so that the section "Database settings" matches your database setup including the password for user eee. (For most people that means changing the line databasePass=secret)
+
+After installation start eXist db and log in using the eXist admin tools and
+* Add a new database named EEE. (Later the EEE software will add five additional collection inside this EEE database)
+* Create a user named eee and assign that user a password (not the same as your admin password).
+* Give user eee write priviledges for the database EEE
+* Edit the restserver.propertises file so that the section "Database settings" matches your database setup including the password for user eee. (For most people that means changing the line databasePass=secret)
+
+## Starting EEE
+* eXist needs to be running (check e.g. by accessing http://localhost:8080/)
+* Run the DemoStarter class in EEE (TODO: this should be explained better for beginners)
+* If EEE starts up at the default port (adjustable in restserver.properties) you can now access EEE at http://localhost:8182/
+* But there is no EHR content in the database, so while DemoStarter is still running the web server now also start se/liu/imt/mi/eee/utils/LoadExample class (TODO: this should be explained better for beginners)
