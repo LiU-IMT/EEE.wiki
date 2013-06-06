@@ -2,7 +2,9 @@
 
 **DOCUMENT UNDER CONSTRUCTION...**
 
-**Installation using the present untested version of instructions might be possible for experienced hackers... Feedback and help is welcome**
+**Installation using the present untested version of instructions might be possible for experienced hackers...**
+
+Feedback and help is welcome, if you find pitfalls during install, please inform us
 
 ##Maven
 * First make sure that your system has Java and Maven installed, see http://maven.apache.org/ (You may need to modify your system path setting manually to be able to execute the mvn command in a simple way from any directory.)
