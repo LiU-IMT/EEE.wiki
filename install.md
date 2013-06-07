@@ -16,7 +16,7 @@ LiU EEE depends on the openEHR java-libs, but right now (when this is written) t
 
 ## Compile LiU EEE
 * Get a copy of LiU EEE (via GIT or ZIP) from https://github.com/LiU-IMT/EEE/ if you have not already done that.
-* Let Maven download dependences, and build and test the EEE project to your local Maven repository in your computer. This is done by simply executing "mvn test" (without quotation marks) in the directory where you cloned or unpacked the EEE project. Wait until the maven process has finished. (Some libraries not easily found in public maven repositories have been provided in the /repo subdirectory of EEE and will (hopefully) automatically be installed from there to your local Maven repository.)
+* Let Maven download dependences, and build, test and install the EEE project to your local Maven repository in your computer. This is done by simply executing 'mvn install' in the directory where you cloned or unpacked the EEE project. Wait until the maven process has finished. (Some libraries not easily found in public maven repositories have been provided in the /repo subdirectory of EEE and will (hopefully) automatically be installed from there to your local Maven repository.)
 
 ##eXist XML database
 * Install version 2.0 (or higher) of the eXist database found at http://exist-db.org/ During installation you will be asked to create and remember an administrator password.
@@ -31,5 +31,6 @@ After installation start eXist db and log in using the eXist admin tools and
 * eXist needs to be running (check e.g. by accessing http://localhost:8080/)
 * Run the DemoStarter class in EEE (TODO: this should be explained better for beginners) One way of doing this is via Maven by runnung the command:`mvn exec:java -Dexec.mainClass="se.liu.imt.mi.eee.DemoStarter"`
 
-* If EEE starts up at the default port (adjustable in restserver.properties) you can now access EEE at http://localhost:8182/
+* If EEE starts up at the default port 8182 (adjustable in restserver.properties) you can now access EEE at http://localhost:8182/
 * But there is no EHR content in the database, so while DemoStarter is still running the web server now also start se/liu/imt/mi/eee/utils/LoadExample class (TODO: this should be explained better for beginners)
+ One way of doing this is via Maven by runnung the command:`mvn exec:java -Dexec.mainClass="se.liu.imt.mi.eee.utils.LoadExample"`
