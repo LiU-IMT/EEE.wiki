@@ -1,10 +1,8 @@
 # Installing LiU EEE
 
-**DOCUMENT UNDER CONSTRUCTION...**
+**Installation using the present version of instructions might be possible for experienced hackers...**
 
-**Installation using the present untested version of instructions might be possible for experienced hackers...**
-
-Feedback and help is welcome, if you find pitfalls during install, please inform us
+Feedback and help is welcome, if you find pitfalls/bugs during install, please inform us by  describing the issue here at https://github.com/LiU-IMT/EEE/issues
 
 ##Maven
 * First make sure that your system has Java and Maven installed, see http://maven.apache.org/ (You may need to modify your system path setting manually to be able to execute the mvn command in a simple way from any directory.)
