@@ -29,6 +29,7 @@ After installation start eXist db and log in using the eXist admin tools and
 
 ## Starting EEE
 * eXist needs to be running (check e.g. by accessing http://localhost:8080/)
-* Run the DemoStarter class in EEE (TODO: this should be explained better for beginners)
+* Run the DemoStarter class in EEE (TODO: this should be explained better for beginners) One way of doing this is via Maven by runnung the command:`mvn exec:java -Dexec.mainClass="se.liu.imt.mi.eee.DemoStarter"`
+
 * If EEE starts up at the default port (adjustable in restserver.properties) you can now access EEE at http://localhost:8182/
 * But there is no EHR content in the database, so while DemoStarter is still running the web server now also start se/liu/imt/mi/eee/utils/LoadExample class (TODO: this should be explained better for beginners)
