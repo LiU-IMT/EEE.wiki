@@ -32,3 +32,6 @@ After installation start eXist db and log in using the eXist admin tools and
 * If EEE starts up at the default port 8182 (adjustable in the file restserver.properties) you can now access EEE at <http://localhost:8182/> using a web browser. (At first startup five document collections are generated inside the EEE database that you previously manually created using the eXist admin console, you should now be able to see them by refreshing the admin console view if you are curious.)
 * But there is no EHR content in the database, so while DemoStarter is still running the web server now, also start se.liu.imt.mi.eee.utils.LoadExample class. Since you don't want to stop the EEE web server, you'll likely need to open another command window and start the example data import there. One way of doing this is via Maven by runnung the command:`mvn exec:java -Dexec.mainClass="se.liu.imt.mi.eee.utils.LoadExample"` in the directory where you cloned or unpacked the EEE project.
 * You can check that the example content was loaded properly by listing it in any relevant view, for example <http://localhost:8182/ehr:example-ehr-id/> or <http://localhost:8182/experiments/timeline3.html#ehr=example-ehr-id&foo=test>
+
+##Known bugs and issues
+Known bugs and issues are listed at https://github.com/LiU-IMT/EEE/issues 
