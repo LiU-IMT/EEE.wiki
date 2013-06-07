@@ -28,9 +28,8 @@ After installation start eXist db and log in using the eXist admin tools and
 * Edit the restserver.propertises file so that the section "Database settings" matches your database setup including the password for user eee. (For most people that means changing the line databasePass=secret)
 
 ## Starting EEE
-* eXist needs to be running (check e.g. by accessing http://localhost:8080/)
-* Run the DemoStarter class in EEE (TODO: this should be explained better for beginners) One way of doing this is via Maven by runnung the command:`mvn exec:java -Dexec.mainClass="se.liu.imt.mi.eee.DemoStarter"`
+* eXist needs to be running first (check e.g. by accessing http://localhost:8080/)
+* Run the DemoStarter class in EEE. One way of doing this is via Maven by runnung the command:`mvn exec:java -Dexec.mainClass="se.liu.imt.mi.eee.DemoStarter"` Your operating system firewall software might ask you if you really want to open port 8182 before allowing that.
 
-* If EEE starts up at the default port 8182 (adjustable in restserver.properties) you can now access EEE at http://localhost:8182/
-* But there is no EHR content in the database, so while DemoStarter is still running the web server now also start se/liu/imt/mi/eee/utils/LoadExample class (TODO: this should be explained better for beginners)
- One way of doing this is via Maven by runnung the command:`mvn exec:java -Dexec.mainClass="se.liu.imt.mi.eee.utils.LoadExample"`
+* If EEE starts up at the default port 8182 (adjustable in restserver.properties) you can now access EEE at http://localhost:8182/ using a web browser.
+* But there is no EHR content in the database, so while DemoStarter is still running the web server now, also start se/liu/imt/mi/eee/utils/LoadExample clasS. Since you don't want to stop the EEE web server, you'll likely need to open another command window and start the example data import there. One way of doing this is via Maven by runnung the command:`mvn exec:java -Dexec.mainClass="se.liu.imt.mi.eee.utils.LoadExample"`
