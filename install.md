@@ -27,7 +27,7 @@ After installation start eXist db and log in using the eXist admin tools and
 
 ## Starting LiU EEE
 * eXist needs to be running first (check this e.g. by accessing <http://localhost:8080/>)
-* Run the DemoStarter class in EEE. One way of doing this is via Maven by runnuig the command:`mvn exec:java -Dexec.mainClass="se.liu.imt.mi.eee.DemoStarter"` Your operating system firewall software might ask you if you really want to open a server and allow access.
+* Run the DemoStarter class in EEE. One way of doing this is via Maven by running the command:`mvn exec:java -Dexec.mainClass="se.liu.imt.mi.eee.DemoStarter"` in the directory where you unpacked LiU EEE. Your operating system firewall software might ask you if you really want to open a web server and allow access.
 
 * If EEE starts up at the default port 8182 (adjustable in the file restserver.properties) you can now access EEE at <http://localhost:8182/> using a web browser. (At first startup five document collections are generated inside the EEE database that you previously manually created using the eXist admin console, you should now be able to see them by refreshing the admin console view if you are curious.)
 * But there is no EHR content in the database, so while DemoStarter is still running the web server now, also start se.liu.imt.mi.eee.utils.LoadExample class. Since you don't want to stop the EEE web server, you'll likely need to open another command window and start the example data import there. One way of doing this is via Maven by runnung the command:`mvn exec:java -Dexec.mainClass="se.liu.imt.mi.eee.utils.LoadExample"` in the directory where you cloned or unpacked the EEE project.
